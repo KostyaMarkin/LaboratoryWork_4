@@ -5,6 +5,7 @@ import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import ru.markin.LaboratoryWork_4.util.SystemName;
 
 @Data
 @Builder
@@ -16,7 +17,7 @@ public class Request {
     private String uid;
     @NotBlank
     private String operationId;
-    private String systemName;
+    private SystemName systemName;
     @NotBlank
     private String systemTime;
     @NotBlank

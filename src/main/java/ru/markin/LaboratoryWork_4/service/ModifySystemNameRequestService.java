@@ -7,6 +7,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;
 import ru.markin.LaboratoryWork_4.model.Request;
 import lombok.extern.slf4j.Slf4j;
+import ru.markin.LaboratoryWork_4.util.SystemName;
 
 import java.util.Date;
 
@@ -30,7 +31,7 @@ public class ModifySystemNameRequestService implements ModifyRequestService{
 
     @Override
     public void changeSystemNameRequest(Request request) {
-        request.setSystemName("Service 1");
+        request.setSystemName(SystemName.Sv1);
         request.setSource("Service 2");
     }
 }

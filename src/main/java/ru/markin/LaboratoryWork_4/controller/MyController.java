@@ -73,6 +73,7 @@ public class MyController {
         }
         modifyResponseService.modify(response);
         modifyRequestService.modify(request);
+        log.info("request: {}", request);
         return new ResponseEntity<>(response, HttpStatus.OK);
     }
 }
